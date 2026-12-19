@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Nomit Chaudhary 👋
 
-<!--
-**nomitchaudhary/nomitchaudhary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Engineer focusing on **Java**, **Data Structures & Algorithms (DSA)**, and building practical projects from the ground up.
 
-Here are some ideas to get you started:
+### 🚀 Currently Focusing On
+- Strengthening problem-solving skills with **Data Structures & Algorithms** in Java
+- Practicing daily coding challenges on **LeetCode**
+- Building foundational software engineering projects and mastering **Git & GitHub**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages & Tools
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+
+### 📌 Goals
+- Build and ship clean, well-documented Java projects
+- Grow consistent problem-solving habits in DSA
+- Collaborate and contribute to open-source projects
